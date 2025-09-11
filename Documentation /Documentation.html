@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Template Documentation</title>
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            background-color: #f7f8fa;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #444;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #0073e6;
+        }
+        h2 {
+            font-size: 1.5em;
+            margin-top: 30px;
+            color: #0056b3;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+        h3 {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 1em;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .code {
+            background: #f0f0f5;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+            color: #333;
+            font-family: monospace;
+            display: block;
+            overflow-x: auto;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            font-size: 0.9em;
+            color: #777;
+            padding: 20px;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Website Template Documentation</h1>
+
+        <div class="section header">
+            <h2>1. Header</h2>
+            <p>The header includes a logo, contact information, social media links, and a navigation menu.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.header</strong>: Main container for the header.</li>
+                <li><strong>.header-upper</strong> & <strong>.header-under</strong>: Define layout for contact info and navigation.</li>
+                <li><strong>.header-inner__logo</strong>: Holds the logo images (light and dark themes).</li>
+                <li><strong>.social__link</strong>: SVG icons for social media links.</li>
+            </ul>
+        </div>
+
+        <div class="section nav">
+            <h2>2. Navigation Menu</h2>
+            <p>The menu contains links to additional page templates with dropdown functionality for <em>Home</em> and <em>Pages</em> links.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.menu</strong>: Defines the main navigation style.</li>
+                <li><strong>.has-submenu</strong> & <strong>.sub-menu</strong>: Styles for dropdown functionality.</li>
+            </ul>
+        </div>
+
+        <div class="section hero">
+            <h2>3. Hero Section</h2>
+            <p>A slider with multiple slides showcasing promotional content.</p>
+            <h3>Components</h3>
+            <ul>
+                <li><strong>.hero-slider</strong> & <strong>.swiper-slide</strong>: Swiper.js components for image sliders.</li>
+                <li><strong>.hero-tile__title</strong>: Main headline for each slide.</li>
+                <li><strong>.bg-stretch</strong>: Full-width background image for each slide.</li>
+            </ul>
+            <h3>JavaScript</h3>
+            <p>Swiper.js is required for carousel functionality.</p>
+        </div>
+
+        <div class="section services">
+            <h2>4. Services Section</h2>
+            <p>Displays services with titles, images, and buttons for more information.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.service-list</strong>: Contains service items.</li>
+                <li><strong>.service-card</strong>: Card-style container for each service.</li>
+            </ul>
+        </div>
+
+        <div class="section offerings">
+            <h2>5. Service Offerings Grid</h2>
+            <p>A responsive grid showing various legal services with icons.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.row-list</strong> & <strong>.row-list__item</strong>: Responsive container and items.</li>
+                <li><strong>.card--overlay</strong>: Provides overlay effects on hover.</li>
+            </ul>
+        </div>
+
+        <div class="section about">
+            <h2>6. About Section</h2>
+            <p>A section with a summary of the organization and awards received.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.about-wrap</strong> & <strong>.section-headline</strong>: Used to style the section title and about text.</li>
+                <li><strong>.row-list.col--3</strong>: Flex layout for award logos in three columns.</li>
+            </ul>
+        </div>
+
+        <div class="section team">
+            <h2>7. Team Section</h2>
+            <p>Profile cards for team members with images, titles, and contact details.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.team</strong>: Container for the team grid.</li>
+                <li><strong>.team-member</strong>: Individual card for each team member.</li>
+            </ul>
+        </div>
+
+        <div class="section stories">
+            <h2>8. Success Stories Slider</h2>
+            <p>A carousel showcasing success stories or case studies.</p>
+            <h3>Components</h3>
+            <ul>
+                <li><strong>.stories-slider</strong> & <strong>.swiper-slide</strong>: Swiper.js for slider functionality.</li>
+                <li><strong>.stories-card</strong>: Container for individual stories.</li>
+            </ul>
+        </div>
+
+        <div class="section cta">
+            <h2>9. Call-to-Action (CTA) Section</h2>
+            <p>A section for users to submit contact information for a free case evaluation.</p>
+            <h3>Components</h3>
+            <ul>
+                <li><strong>.cta-form</strong>: Main form container.</li>
+                <li><strong>.form-row</strong>: Flexbox for form fields.</li>
+            </ul>
+        </div>
+
+        <div class="section footer-section">
+            <h2>10. Footer Section</h2>
+            <p>Contains contact information, quick links, and social media icons.</p>
+            <h3>CSS Classes</h3>
+            <ul>
+                <li><strong>.footer-upper</strong> & <strong>.footer-under</strong>: Contain footer elements like links and copyright text.</li>
+                <li><strong>.social__link</strong>: SVG icons for social media links.</li>
+            </ul>
+        </div>
+
+        <div class="section scripts">
+            <h2>11. Scripts and External Resources</h2>
+            <p>This template includes external resources such as CSS files, JavaScript libraries, and Google Fonts for a consistent and customizable design.</p>
+            <h3>Components</h3>
+            <ul>
+                <li><strong>CSS</strong>: <code>css/main.css</code> contains primary styles.</li>
+                <li><strong>JavaScript</strong>: <code>js/all.js</code> for interactive components and Swiper.js integration.</li>
+                <li><strong>Fonts</strong>: Google Fonts - <em>Libre Baskerville</em> and <em>Roboto</em>.</li>
+            </ul>
+        </div>
+
+        <div class="section notes">
+            <h2>12. Additional Notes</h2>
+            <p>This template provides a fully responsive layout for a legal services website, leveraging modern JavaScript libraries and custom styles for interactivity and usability.</p>
+            <h3>Images</h3>
+            <p>All images, including backgrounds and icons, are stored in the <code>img</code> folder.</p>
+            <h3>Accessibility</h3>
+            <p>All links and images have alt text and ARIA roles where necessary for improved accessibility.</p>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
