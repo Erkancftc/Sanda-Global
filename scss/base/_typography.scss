@@ -1,0 +1,290 @@
+// Typography
+
+h1, .h1,
+h2, .h2,
+h3, .h3,
+h4, .h4,
+h5, .h5,
+h6, .h6 {
+  line-height: 1.4;
+  // margin: 0 0 12px;
+  margin: 0 0 15px;
+}
+
+
+h1, .h1{
+  font-family: 'Libre Baskerville';
+  font-size: $h1-font-size;
+  font-weight: 400;
+  // line-height: 72px;
+  letter-spacing: -1.45px;
+  @include media("<desktop") {
+    font-size: 36px;
+  }
+}
+
+h2, .h2 {
+  font-size: $h2-font-size;
+  @include media("<desktop") {
+    font-size: 28px;
+  }
+}
+
+h2,
+h3,
+.h3{
+  font-family: 'Libre Baskerville';
+  font-weight: 400;
+  letter-spacing: -0.6px;
+}
+
+h3, .h3 {
+  font-size: $h3-font-size;
+  font-weight: 300;
+  // line-height: 36px;
+}
+
+h4, .h4 {
+  font-size: $h4-font-size;
+  // line-height: 36px;
+  letter-spacing: -0.6px;
+}
+
+
+h5, .h5 {
+  font-size: $h5-font-size;
+}
+
+h6, .h6 {
+  font-size: $h6-font-size;
+  margin: 0 0 10px;
+}
+
+.text--subtitle{
+  font-size: $h3-font-size;
+  letter-spacing: -0.6px;
+}
+
+p {
+  margin: 0 0 15px;
+  &:last-child{
+    margin-bottom: 0;
+  }
+
+  a{
+    color: #43B1E7;
+    text-decoration: underline;
+  }
+}
+
+a{
+  color: inherit;
+  text-decoration: none;
+  transition: all .35s ease;
+  &:hover{
+    color: #1D40CA;
+  }
+}
+
+.subtitle{
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+blockquote{
+	font-family: 'Libre Baskerville';
+	font-size: 24px;
+  line-height: 1.6;
+  padding: 0 0 0 50px;
+  max-width: 635px;
+  position: relative;
+  letter-spacing: -0.025em;
+	margin: 0;
+  &:not([class]){
+    &::before{
+      content: '';
+      position: absolute;
+      top: 10px;
+      left: 0;
+      width: 32px;
+      height: 24px;
+      opacity: .1;
+      background: url("data:image/svg+xml,%3Csvg width='32' height='24' viewBox='0 0 32 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 1.05075C31.4269 3.2796 30.6945 5.6995 29.803 8.31045C28.9114 10.9214 27.9244 13.5005 26.8418 16.0478C25.8229 18.6587 24.804 21.1105 23.7851 23.403H17.4806C18.1174 20.9831 18.7224 18.3721 19.2955 15.5702C19.9323 12.8318 20.5055 10.1254 21.0149 7.45075C21.5881 4.71244 22.0338 2.22886 22.3522 0H31.3313L32 1.05075ZM14.3284 1.05075C13.7552 3.2796 13.0229 5.6995 12.1313 8.31045C11.2398 10.9214 10.2527 13.5005 9.17015 16.0478C8.15124 18.6587 7.13234 21.1105 6.11343 23.403H0C0.445771 21.6199 0.891542 19.7095 1.33731 17.6716C1.78308 15.6338 2.19701 13.5642 2.5791 11.4627C3.02488 9.42488 3.40697 7.41891 3.72537 5.44478C4.10746 3.47065 4.42587 1.65572 4.6806 0H13.6597L14.3284 1.05075Z' fill='%23051C2C'/%3E%3C/svg%3E%0A") no-repeat;
+      background-size: cover;
+    }
+  }
+  p{
+    margin: 0;
+  }
+  cite{
+    display: block;
+    font-size: 15px;
+    line-height: 24px;
+    margin: 14px 0 16px -52px;
+    font-style: normal;
+    position: relative;
+    &::before{
+      width: 30px;
+      height: 0;
+      border-top: 1px solid;
+      content: '';
+      opacity: 0.6;
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+  }
+}
+
+
+
+// Grid
+
+.row{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 30px;
+	@include media(">=desktop") {
+    margin-left: -15px;
+    margin-right: -15px;
+    flex-direction: row;
+    gap: 0;
+  }
+  >*{
+    @include media(">=desktop") {
+      padding-right: 15px;
+      padding-left: 15px;
+    }
+  }
+}
+
+.col-1{
+  @include media(">=desktop") {
+    width: 8.33333333%;
+  }
+}
+.col-2{
+  @include media(">=desktop") {
+    width: 16.66666667%;
+  }
+}
+.col-3{
+  @include media(">=desktop") {
+    width: 25%;
+  }
+}
+.col-4{
+  @include media(">=desktop") {
+    width: 33.33333333%;
+  }
+}
+.col-5{
+  @include media(">=desktop") {
+    width: 41.66666667%;
+  }
+}
+.col-6{
+  @include media(">=desktop") {
+    width: 50%;
+  }
+}
+.col-7{
+  @include media(">=desktop") {
+    width: 58.33333333%;
+  }
+}
+.col-8{
+  @include media(">=desktop") {
+    width: 66.66666667%;
+  }
+}
+.col-9{
+  @include media(">=desktop") {
+    width: 75%;
+  }
+}
+.col-10{
+  @include media(">=desktop") {
+    width: 83.33333333%;
+  }
+}
+.col-11{
+  @include media(">=desktop") {
+    width: 91.66666667%;
+  }
+}
+.col-12{
+  width: 100%;
+}
+
+.align--center{
+  align-items: center;
+}
+
+.align--start{
+  @include media(">=tablet") {
+    align-items: flex-start !important;
+  }
+}
+
+.visible--md{
+	@include media("<desktop") {
+		display: none !important;
+	}
+}
+
+.hidden--md{
+	@include media(">=desktop") {
+		display: none !important;
+	}
+}
+
+.visible--lg{
+	@include media("<laptop") {
+		display: none !important;
+	}
+}
+
+.hidden--lg{
+	@include media(">=laptop") {
+		display: none !important;
+	}
+}
+
+.text--white{
+	color: #fff;
+}
+
+.text--primary{
+	color: #1D40CA;
+}
+
+.text--secondary{
+	color: #43b1e7 !important;
+}
+
+.text--m{
+  font-size: 18px;
+}
+
+.opacity-3{
+  opacity: 0.3;
+}
+
+// Spacing
+
+.mb--3{
+  margin-bottom: 30px !important;
+}
+
+.mb--5{
+  margin-bottom: 50px !important;
+}
+
+.text--uppercase{
+  text-transform: uppercase;
+}

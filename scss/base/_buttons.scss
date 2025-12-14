@@ -1,0 +1,132 @@
+.btn{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 700;
+    padding: 13px 28px;
+    background: transparent;
+    border: 2px solid transparent;
+    transition: all .35s ease;
+    &--outline-primary{
+        color: #051c2c;
+        border-color: #1d40ca;
+        &:hover{
+            color: #fff;
+            background-color: #1d40ca;
+        }
+    }
+
+    &--primary{
+        color: #fff;
+        border-color: #1d40ca;
+        background-color: #1d40ca;
+        &:hover{
+            color: #fff;
+            background-color: #43B1E7;
+            border-color: #43B1E7;
+        }
+    }
+
+    &--outline-secondary{
+        color: #fff;
+        border-color: #43B1E7;
+        &:hover{
+            color: #fff;
+            background-color: #43B1E7;
+        }
+    }
+
+    &--secondary{
+        color: #fff;
+        border-color: #43B1E7;
+        background-color: #43B1E7;
+        &:hover{
+            color: #fff;
+            border-color: #051c2c;
+            background-color: #051c2c;
+        }
+    }
+
+    &--white{
+        color: #1d40ca;
+        background-color: #fff;
+        border-color: #fff;
+        &:hover{
+            color: #fff;
+            background-color: #43B1E7;
+            border-color: #43B1E7;
+        }
+    }
+
+    &--outline-white{
+        color: #fff;
+        border-color: #fff;
+        &:hover{
+            color: #fff;
+            border-color: #1d40ca;
+            background-color: #1d40ca;
+        }
+    }
+
+    &--outline{
+        border: none;
+        padding: 0;
+    }
+
+    &--link{
+        padding: 0 20px 0 0;
+        position: relative;
+        border: none;
+        &::after,
+        &::before{
+            content: '';
+            position: absolute;
+        }
+
+        &:after{
+            top: 50%;
+            right: 0;
+            width: 15px;
+            height: 15px;
+            background-color: #1D40CA;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+        &::before{
+            top: 9px;
+            right: 6px;
+            width: 4px;
+            height: 4px;
+            z-index: 1;
+            border-bottom: 1px solid #fff;
+            border-left: 1px solid #fff;
+            transform: rotate(-135deg);
+        }
+    }
+
+    .icon{
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 10px;
+        fill: currentColor;
+    }
+
+    &:hover{
+        text-decoration: none;
+    }
+}
+
+.btn-share{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: bold;
+    .icon{
+        flex-shrink: 0;
+        fill: currentColor;
+    }
+}

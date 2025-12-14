@@ -1,0 +1,9 @@
+// @prepros-append jquery-3.7.1.min.js
+// @prepros-append vendors/swiper-bundle.min.js
+// @prepros-append vendors/chart.js
+// @prepros-append vendors/isotope.pkgd.min.js
+// @prepros-append vendors/packery.pkgd.min.js
+// @prepros-append vendors/jquery.vide.min.js
+// @prepros-append vendors/countUp.min.js
+// @prepros-append vendors/waypoints.min.js
+// @prepros-append jquery.main.js

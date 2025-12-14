@@ -1,0 +1,150 @@
+.footer{
+    overflow: hidden;
+    font-size: 13px;
+    line-height: 1.2;
+    color: #abc3e1;
+    position: relative;
+}
+
+.footer-logo{
+    display: block;
+    width: 270px;
+    img{
+        display: block;
+        width: 100%;
+    }
+}
+
+.footer-upper{
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 57px;
+    padding-bottom: 57px;
+    gap: 30px 15px;
+    @include media(">=desktop") {
+        margin-left: -15px;
+        margin-right: -15px;
+        gap: 0;
+    }
+    &__col{
+        @include media("<desktop") {
+            width: calc(50% - 8px);
+        }
+        @include media("<tablet") {
+            width: 100%;
+        }
+        @include media(">=desktop") {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+        &.col--4{
+            @include media(">=desktop") {
+                width: 33.33333333%;
+            }
+        }
+        &.col--2{
+            @include media(">=desktop") {
+                width: 16.66666667%;
+            }
+        }
+    }
+
+    &__title{
+        font-size: 16px;
+        font-weight: normal;
+        line-height: 1.2;
+        text-transform: uppercase;
+        color: #fff;
+        margin-bottom: 16px;
+    }
+}
+
+.footer-contact{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 2px solid rgba(247,248,248,0.1);
+    border-bottom: 2px solid rgba(247,248,248,0.1);
+    @include media(">=desktop") {
+        flex-direction: row;
+    }
+    &__item{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .social{
+        &__link{
+            &:hover{
+                svg{
+                    fill: #fff;
+                }
+            }
+            svg{
+                fill: #abc3e1;
+            }
+        }
+    }
+
+    .info-list{
+        &__link{
+            color: #fff;
+        }
+    }
+}
+
+.info-list{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    @include media(">=desktop") {
+        flex-wrap: nowrap;
+    }
+    &__text{
+        display: inline-block;
+        margin-right: 5px;
+        font-size: 12px;
+        text-transform: uppercase;
+    }
+
+    &__link{
+        color: inherit;
+        font-size: 14px;
+        font-weight: bold;
+    }
+}
+
+.footer-list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+    &--row{
+        flex-direction: row;
+        flex-wrap: wrap;
+        @include media("<desktop") {
+            justify-content: center;
+        }
+    }
+    &__link{
+        display: block;
+        color: #abc3e1;
+        font-weight: 300;
+        &:hover{
+            color: #43B1E7;
+            text-decoration: none;
+        }
+    }
+}
+
+.footer-under{
+    padding: 24px 0;
+}
